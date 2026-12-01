@@ -1,5 +1,12 @@
 # IS373 App Studio
 
+## Individual Review 3 checked release
+
+The [hosted assistant](https://shiv-is373.xyz/rag) retrieves evidence from an
+embedded PostgreSQL documentation graph and can run FLAN-T5 in the browser.
+See the [current setup and checks](docs/review-3/graph-release.md).
+The [initial extractive release](docs/review-3/release.md) is dated history.
+
 ## Individual Review 2 build
 
 The `review-2-build` branch adds a [hosted portfolio](https://shiv-is373.xyz/portfolio)

@@ -1,0 +1,7 @@
+<urn:pg18:psql_copy> <urn:pg18:file_reader> "psql client" <urn:pg18:pg18-psql-3ee6d3f03c369649> .
+<urn:pg18:sql_copy> <urn:pg18:file_reader> "PostgreSQL server (COPY with a filename)" <urn:pg18:pg18-copy-b91294c2cfe3f91b> .
+<urn:pg18:json> <urn:pg18:storage_format> "exact input text" <urn:pg18:pg18-json-f9c8cfba826f39e5> .
+<urn:pg18:jsonb> <urn:pg18:storage_format> "decomposed binary" <urn:pg18:pg18-json-f9c8cfba826f39e5> .
+<urn:pg18:jsonb> <urn:pg18:supports> "indexing" <urn:pg18:pg18-json-f9c8cfba826f39e5> .
+<urn:pg18:json> <urn:pg18:duplicate_keys> "keeps all key/value pairs" <urn:pg18:pg18-json-1ce33e51d7ef8754> .
+<urn:pg18:jsonb> <urn:pg18:duplicate_keys> "keeps only the last value" <urn:pg18:pg18-json-1ce33e51d7ef8754> .

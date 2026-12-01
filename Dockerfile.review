@@ -6,6 +6,8 @@ RUN useradd --uid 10001 --create-home appuser && mkdir /data && chown appuser /d
 COPY app app
 COPY studio_tools studio_tools
 COPY corpus corpus
+RUN python -c "from app.features.review_graph import DATA, Store, RdfFormat; s=Store('/app/pg-graph'); s.load(path=DATA, format=RdfFormat.N_QUADS); s.flush()"
+ENV REVIEW_GRAPH_INDEX=/app/pg-graph
 USER appuser
 ENV APP_MODE=production STUDIO_LIVE_RELOAD=0 APP_DATABASE=/data/studio.sqlite3
 EXPOSE 8000

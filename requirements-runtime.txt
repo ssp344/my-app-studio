@@ -4,3 +4,4 @@ Jinja2==3.1.6
 pwdlib[argon2]==0.3.1
 PyJWT==2.15.1
 python-multipart==0.0.32
+pyoxigraph==0.5.13
