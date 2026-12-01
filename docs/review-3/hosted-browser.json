@@ -1,0 +1,168 @@
+{
+  "environment": "hosted HTTPS Chromium browser",
+  "phone": "emulated 390x844, not a physical phone",
+  "routes": [
+    {
+      "route": "/portfolio",
+      "http_status": 200,
+      "width": {
+        "document": 390,
+        "viewport": 390
+      },
+      "skip_to_main": true
+    },
+    {
+      "route": "/portfolio/rag",
+      "http_status": 200,
+      "width": {
+        "document": 390,
+        "viewport": 390
+      },
+      "skip_to_main": true
+    },
+    {
+      "route": "/portfolio/delivery",
+      "http_status": 200,
+      "width": {
+        "document": 390,
+        "viewport": 390
+      },
+      "skip_to_main": true
+    },
+    {
+      "route": "/rag",
+      "http_status": 200,
+      "width": {
+        "document": 390,
+        "viewport": 390
+      },
+      "skip_to_main": true
+    }
+  ],
+  "keyboard": [
+    "Skip to content",
+    "SPShiv Patel",
+    "Work",
+    "Direction",
+    "Docs assistant",
+    "GitHub"
+  ],
+  "keyboard_work_link": true,
+  "keyboard_direction_link": true,
+  "group_case_navigation": true,
+  "import_status": "15 selected chunks ready; 0 newly inserted. Existing IDs are reused.",
+  "unsupported": {
+    "question": "Does jsonb automatically encrypt credit card numbers?",
+    "mode": "extractive (no generative model)",
+    "status": "insufficient_evidence",
+    "answer": "Insufficient evidence in the selected imported excerpts. Try a question about PostgreSQL COPY, psql \\copy, or json/jsonb.",
+    "retrieved": [
+      {
+        "id": "pg18-json-f9c8cfba826f39e5",
+        "source_id": "json",
+        "title": "JSON Types: introduction",
+        "source_url": "https://www.postgresql.org/docs/18/datatype-json.html#DATATYPE-JSON",
+        "version": "18",
+        "paragraph": 3,
+        "text": "The json and jsonb data types accept almost identical sets of values as input. The major practical difference is one of efficiency. The json data type stores an exact copy of the input text, which processing functions must reparse on each execution; while jsonb data is stored in a decomposed binary format that makes it slightly slower to input due to added conversion overhead, but significantly faster to process, since no reparsing is needed. jsonb also supports indexing, which can be a significant advantage.",
+        "sha256": "f9c8cfba826f39e58e4282aca6767b1e2281590b8a72e3383e21a64e94b2c793",
+        "fetched_at": "2026-11-19",
+        "score": 0.226557
+      },
+      {
+        "id": "pg18-json-9def7e0584ca1016",
+        "source_id": "json",
+        "title": "JSON Types: introduction",
+        "source_url": "https://www.postgresql.org/docs/18/datatype-json.html#DATATYPE-JSON",
+        "version": "18",
+        "paragraph": 2,
+        "text": "PostgreSQL offers two types for storing JSON data: json and jsonb. To implement efficient query mechanisms for these data types, PostgreSQL also provides the jsonpath data type described in Section 8.14.7.",
+        "sha256": "9def7e0584ca1016ff5fc36e39474575361b386b28ed80c62a79d3bc99e04982",
+        "fetched_at": "2026-11-19",
+        "score": 0.163923
+      }
+    ],
+    "evidence_check": {
+      "method": "conservative lexical coverage of quoted text; not entailment",
+      "uncovered_terms": [
+        "automatically",
+        "card",
+        "credit",
+        "encrypt",
+        "numbers"
+      ]
+    },
+    "sources": [],
+    "corpus_digest": "e39e6eea068f00e9661ac1665d76184c210b5c1b3468098ae9b81162a0d13ce7"
+  },
+  "supported": {
+    "question": "How does jsonb differ from json?",
+    "mode": "extractive (no generative model)",
+    "status": "supported_excerpt",
+    "answer": "[1] The json and jsonb data types accept almost identical sets of values as input. The major practical difference is one of efficiency. The json data type stores an exact copy of the input text, which processing functions must reparse on each execution; while jsonb data is stored in a decomposed binary format that makes it slightly slower to input due to added conversion overhead, but significantly faster to process, since no reparsing is needed. jsonb also supports indexing, which can be a significant advantage.",
+    "retrieved": [
+      {
+        "id": "pg18-json-f9c8cfba826f39e5",
+        "source_id": "json",
+        "title": "JSON Types: introduction",
+        "source_url": "https://www.postgresql.org/docs/18/datatype-json.html#DATATYPE-JSON",
+        "version": "18",
+        "paragraph": 3,
+        "text": "The json and jsonb data types accept almost identical sets of values as input. The major practical difference is one of efficiency. The json data type stores an exact copy of the input text, which processing functions must reparse on each execution; while jsonb data is stored in a decomposed binary format that makes it slightly slower to input due to added conversion overhead, but significantly faster to process, since no reparsing is needed. jsonb also supports indexing, which can be a significant advantage.",
+        "sha256": "f9c8cfba826f39e58e4282aca6767b1e2281590b8a72e3383e21a64e94b2c793",
+        "fetched_at": "2026-11-19",
+        "score": 0.317295
+      },
+      {
+        "id": "pg18-json-9def7e0584ca1016",
+        "source_id": "json",
+        "title": "JSON Types: introduction",
+        "source_url": "https://www.postgresql.org/docs/18/datatype-json.html#DATATYPE-JSON",
+        "version": "18",
+        "paragraph": 2,
+        "text": "PostgreSQL offers two types for storing JSON data: json and jsonb. To implement efficient query mechanisms for these data types, PostgreSQL also provides the jsonpath data type described in Section 8.14.7.",
+        "sha256": "9def7e0584ca1016ff5fc36e39474575361b386b28ed80c62a79d3bc99e04982",
+        "fetched_at": "2026-11-19",
+        "score": 0.239164
+      },
+      {
+        "id": "pg18-json-dba6a7713552b0ff",
+        "source_id": "json",
+        "title": "JSON Types: introduction",
+        "source_url": "https://www.postgresql.org/docs/18/datatype-json.html#DATATYPE-JSON",
+        "version": "18",
+        "paragraph": 1,
+        "text": "JSON data types are for storing JSON (JavaScript Object Notation) data, as specified in RFC 7159. Such data can also be stored as text, but the JSON data types have the advantage of enforcing that each stored value is valid according to the JSON rules. There are also assorted JSON-specific functions and operators available for data stored in these data types; see Section 9.16.",
+        "sha256": "dba6a7713552b0ff90284304e60d06acd8d32f0e5d90fc118e048d39bb3c97bd",
+        "fetched_at": "2026-11-19",
+        "score": 0.158304
+      },
+      {
+        "id": "pg18-json-1ce33e51d7ef8754",
+        "source_id": "json",
+        "title": "JSON Types: introduction",
+        "source_url": "https://www.postgresql.org/docs/18/datatype-json.html#DATATYPE-JSON",
+        "version": "18",
+        "paragraph": 4,
+        "text": "Because the json type stores an exact copy of the input text, it will preserve semantically-insignificant white space between tokens, as well as the order of keys within JSON objects. Also, if a JSON object within the value contains the same key more than once, all the key/value pairs are kept. (The processing functions consider the last value as the operative one.) By contrast, jsonb does not preserve white space, does not preserve the order of object keys, and does not keep duplicate object keys. If duplicate keys are specified in the input, only the last value is kept.",
+        "sha256": "1ce33e51d7ef87547eb0abadbb308f69f64c2b5073e852ca0b7daf5bfa444672",
+        "fetched_at": "2026-11-19",
+        "score": 0.148219
+      }
+    ],
+    "evidence_check": {
+      "method": "conservative lexical coverage of quoted text; not entailment",
+      "uncovered_terms": []
+    },
+    "sources": [
+      {
+        "citation": 1,
+        "chunk_id": "pg18-json-f9c8cfba826f39e5",
+        "url": "https://www.postgresql.org/docs/18/datatype-json.html#DATATYPE-JSON",
+        "title": "JSON Types: introduction"
+      }
+    ],
+    "corpus_digest": "e39e6eea068f00e9661ac1665d76184c210b5c1b3468098ae9b81162a0d13ce7"
+  },
+  "selection_change_disables_query": true
+}

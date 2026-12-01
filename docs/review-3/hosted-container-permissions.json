@@ -1,0 +1,27 @@
+{
+  "environment": "deployed container; isolated temporary runtime for member/admin; production anonymous request separately",
+  "production_anonymous": {
+    "/api/admin": 401,
+    "/api/me": 401,
+    "/admin": 303
+  },
+  "signup_role_rejected": 422,
+  "member": {
+    "/api/admin": 403,
+    "/admin": 403,
+    "/api/me": 200,
+    "/portfolio": 200,
+    "/rag": 200
+  },
+  "admin_same_session": {
+    "/api/admin": 200,
+    "/admin": 200,
+    "/api/me": 200,
+    "/portfolio": 200,
+    "/rag": 200
+  },
+  "downgraded_same_session": {
+    "/api/admin": 403,
+    "/admin": 403
+  }
+}

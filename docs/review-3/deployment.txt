@@ -1,0 +1,185 @@
+ Image is373-individual-review:build2 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 573B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile.review
+#2 transferring dockerfile: 533B 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12-slim
+#3 DONE 0.6s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 121B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 514.72kB 0.1s done
+#5 DONE 0.1s
+
+#6 [1/8] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#6 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.1s done
+#6 DONE 0.3s
+
+#6 [1/8] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#6 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.1s done
+#6 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 2.10MB / 12.12MB 0.2s
+#6 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.05MB / 1.29MB 0.2s
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 2.10MB / 29.84MB 0.2s
+#6 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 4.19MB / 12.12MB 0.3s
+#6 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 0.2s done
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 6.29MB / 29.84MB 0.3s
+#6 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 8.39MB / 12.12MB 0.5s
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 11.53MB / 29.84MB 0.5s
+#6 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 0.6s done
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 17.83MB / 29.84MB 0.6s
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 27.26MB / 29.84MB 0.8s
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.9s done
+#6 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+#6 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 1.9s done
+#6 DONE 3.3s
+
+#6 [1/8] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#6 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6
+#6 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.2s done
+#6 DONE 3.5s
+
+#6 [1/8] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#6 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+#6 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.9s done
+#6 DONE 4.3s
+
+#6 [1/8] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#6 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 0.1s done
+#6 DONE 4.4s
+
+#7 [2/8] WORKDIR /app
+#7 DONE 0.1s
+
+#8 [3/8] COPY requirements-runtime.txt .
+#8 DONE 0.1s
+
+#9 [4/8] RUN pip install --no-cache-dir -r requirements-runtime.txt
+#9 4.903 Collecting fastapi==0.162.0 (from -r requirements-runtime.txt (line 1))
+#9 4.932   Downloading fastapi-0.162.0-py3-none-any.whl.metadata (26 kB)
+#9 5.002 Collecting uvicorn==0.54.0 (from -r requirements-runtime.txt (line 2))
+#9 5.005   Downloading uvicorn-0.54.0-py3-none-any.whl.metadata (6.6 kB)
+#9 5.034 Collecting Jinja2==3.1.6 (from -r requirements-runtime.txt (line 3))
+#9 5.040   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#9 5.056 Collecting pwdlib==0.3.1 (from pwdlib[argon2]==0.3.1->-r requirements-runtime.txt (line 4))
+#9 5.063   Downloading pwdlib-0.3.1-py3-none-any.whl.metadata (5.6 kB)
+#9 5.099 Collecting PyJWT==2.15.1 (from -r requirements-runtime.txt (line 5))
+#9 5.106   Downloading pyjwt-2.15.1-py3-none-any.whl.metadata (3.5 kB)
+#9 5.128 Collecting python-multipart==0.0.32 (from -r requirements-runtime.txt (line 6))
+#9 5.134   Downloading python_multipart-0.0.32-py3-none-any.whl.metadata (2.1 kB)
+#9 5.193 Collecting starlette>=0.46.0 (from fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+#9 5.198   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+#9 5.493 Collecting pydantic>=2.9.0 (from fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+#9 5.500   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#9 5.545 Collecting typing-extensions>=4.8.0 (from fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+#9 5.550   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#9 5.563 Collecting typing-inspection>=0.4.2 (from fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+#9 5.569   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#9 5.580 Collecting annotated-doc>=0.0.2 (from fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+#9 5.584   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+#9 5.623 Collecting opentelemetry-api>=1.44.0 (from fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+#9 5.629   Downloading opentelemetry_api-1.45.3-py3-none-any.whl.metadata (1.4 kB)
+#9 5.678 Collecting click>=7.0 (from uvicorn==0.54.0->-r requirements-runtime.txt (line 2))
+#9 5.684   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#9 5.699 Collecting h11>=0.8 (from uvicorn==0.54.0->-r requirements-runtime.txt (line 2))
+#9 5.705   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#9 5.837 Collecting MarkupSafe>=2.0 (from Jinja2==3.1.6->-r requirements-runtime.txt (line 3))
+#9 5.844   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#9 5.887 Collecting argon2-cffi>=23.1.0 (from pwdlib[argon2]==0.3.1->-r requirements-runtime.txt (line 4))
+#9 5.892   Downloading argon2_cffi-25.1.0-py3-none-any.whl.metadata (4.1 kB)
+#9 5.923 Collecting argon2-cffi-bindings (from argon2-cffi>=23.1.0->pwdlib[argon2]==0.3.1->-r requirements-runtime.txt (line 4))
+#9 5.930   Downloading argon2_cffi_bindings-26.2.0-cp310-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (7.6 kB)
+#9 6.013 Collecting annotated-types>=0.6.0 (from pydantic>=2.9.0->fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+#9 6.023   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#9 8.470 Collecting pydantic-core==2.50.5 (from pydantic>=2.9.0->fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+#9 8.475   Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+#9 8.533 Collecting anyio<5,>=4.0.0 (from starlette>=0.46.0->fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+#9 8.539   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#9 8.584 Collecting idna>=2.8 (from anyio<5,>=4.0.0->starlette>=0.46.0->fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+#9 8.589   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#9 8.779 Collecting cffi>=1.0.1 (from argon2-cffi-bindings->argon2-cffi>=23.1.0->pwdlib[argon2]==0.3.1->-r requirements-runtime.txt (line 4))
+#9 8.784   Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+#9 8.803 Collecting pycparser (from cffi>=1.0.1->argon2-cffi-bindings->argon2-cffi>=23.1.0->pwdlib[argon2]==0.3.1->-r requirements-runtime.txt (line 4))
+#9 8.808   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+#9 8.824 Downloading fastapi-0.162.0-py3-none-any.whl (148 kB)
+#9 8.831 Downloading uvicorn-0.54.0-py3-none-any.whl (87 kB)
+#9 8.838 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#9 8.844 Downloading pwdlib-0.3.1-py3-none-any.whl (9.3 kB)
+#9 8.848 Downloading pyjwt-2.15.1-py3-none-any.whl (33 kB)
+#9 8.854 Downloading python_multipart-0.0.32-py3-none-any.whl (30 kB)
+#9 8.859 Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+#9 8.865 Downloading argon2_cffi-25.1.0-py3-none-any.whl (14 kB)
+#9 8.870 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#9 8.876 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#9 8.880 Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#9 8.886 Downloading opentelemetry_api-1.45.3-py3-none-any.whl (60 kB)
+#9 8.891 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#9 8.901 Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#9 8.918    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 226.4 MB/s eta 0:00:00
+#9 8.923 Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+#9 8.929 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#9 8.934 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#9 8.940 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#9 8.945 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#9 8.951 Downloading argon2_cffi_bindings-26.2.0-cp310-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (26 kB)
+#9 8.956 Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+#9 8.960 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#9 8.966 Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+#9 9.111 Installing collected packages: typing-extensions, python-multipart, PyJWT, pycparser, pwdlib, MarkupSafe, idna, h11, click, annotated-types, annotated-doc, uvicorn, typing-inspection, pydantic-core, opentelemetry-api, Jinja2, cffi, anyio, starlette, pydantic, argon2-cffi-bindings, fastapi, argon2-cffi
+#9 12.35 Successfully installed Jinja2-3.1.6 MarkupSafe-3.0.4 PyJWT-2.15.1 annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 argon2-cffi-25.1.0 argon2-cffi-bindings-26.2.0 cffi-2.1.1 click-8.5.1 fastapi-0.162.0 h11-0.16.0 idna-3.20 opentelemetry-api-1.45.3 pwdlib-0.3.1 pycparser-3.12 pydantic-2.14.4 pydantic-core-2.50.5 python-multipart-0.0.32 starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.54.0
+#9 12.35 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#9 12.47 
+#9 12.47 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#9 12.47 [notice] To update, run: pip install --upgrade pip
+#9 DONE 13.1s
+
+#10 [5/8] RUN useradd --uid 10001 --create-home appuser && mkdir /data && chown appuser /data
+#10 DONE 1.3s
+
+#11 [6/8] COPY app app
+#11 DONE 0.2s
+
+#12 [7/8] COPY studio_tools studio_tools
+#12 DONE 0.1s
+
+#13 [8/8] COPY corpus corpus
+#13 DONE 0.1s
+
+#14 exporting to image
+#14 exporting layers
+#14 exporting layers 3.4s done
+#14 exporting manifest sha256:334e1d1fcd71d848326955930affcfd5c908e047a8e9a09792eda401ce6adc11
+#14 exporting manifest sha256:334e1d1fcd71d848326955930affcfd5c908e047a8e9a09792eda401ce6adc11 0.0s done
+#14 exporting config sha256:0bb45aa3a15fc1f9c7f9eaea9846536a01b2fa30aeaa8213dc2db3e5bae40fa7 0.0s done
+#14 exporting attestation manifest sha256:f88d9d0c00babd9e9834cb1ce5ac758331261915d53cd010aeee57c3574e74cf 0.0s done
+#14 exporting manifest list sha256:651e05a29a839fb188503d73572da0cf23c6e16a0ff6319899a404e6da746c77
+#14 exporting manifest list sha256:651e05a29a839fb188503d73572da0cf23c6e16a0ff6319899a404e6da746c77 0.0s done
+#14 naming to docker.io/library/is373-individual-review:build2 0.0s done
+#14 unpacking to docker.io/library/is373-individual-review:build2
+#14 unpacking to docker.io/library/is373-individual-review:build2 1.1s done
+#14 DONE 4.7s
+
+#15 resolving provenance for metadata file
+#15 DONE 0.1s
+ Image is373-individual-review:build2 Built 
+ Container is373-individual-review-review-1 Recreate 
+ Container is373-individual-review-review-1 Recreated 
+ Container is373-individual-review-review-1 Starting 
+ Container is373-individual-review-review-1 Started 
+NAME                               IMAGE                            COMMAND                  SERVICE   CREATED         STATUS                  PORTS
+is373-individual-review-review-1   is373-individual-review:build2   "uvicorn app.main:cr…"   review    2 seconds ago   Up Less than a second   8000/tcp
+is373-individual-review-review-1 b4cbad897ae2 Up Less than a second
+is373-production-1 840cbfc2ee46 Up 2 weeks
+is373-studio-calculator-calculator-1 d6b7687a35ea Up 4 weeks (healthy)
+is373-qa-1 34d28d04ca21 Up 7 weeks
+hosting373-traefik-1 f73afc908783 Up 7 weeks (healthy)
+77e088dae950cec98fe69274eb3d6c7289f546b2316477ec72b54c3ae925e585  app/features/review.py
+d6bf2e57d9db1380bb2fb2ae98ef213150dc8675c6b496918472bd868a0a339f  app/templates/portfolio.html
+b075741bca7bfd2f337f296c2a6b4b2862f18131f69f12fa29c7d582416b3946  corpus/chunks.json
+aed645b47217ef19cf2e06d8cb34a15f2ab4f122

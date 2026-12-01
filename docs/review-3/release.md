@@ -37,3 +37,13 @@ Deployment transfers only `app/`, `studio_tools/`, `corpus/`, `Dockerfile.review
 ## Attribution
 
 Shiv supplied this release scope, the exact failing question and preservation requirements. Verified group contributions are the existing planning reviews/approvals and documentation activity linked from the portfolio. Codex wrote the guard, regression/browser checks, revised case studies, deployment/evidence and record. New tests are Codex observations. No new student interpretation, peer feedback, group build outcome, or Canvas submission is asserted.
+
+## Observed release results
+
+Deployed code: `aed645b47217ef19cf2e06d8cb34a15f2ab4f122` ([PR #8](https://github.com/ssp344/my-app-studio/pull/8)). The source hashes in `deployment.txt` match this checkout. `restart-fixed-check.json` repeats the 15-record/identical-digest restart check on the fixed code, with a query before reimport and zero inserts afterward. `hosted-checks.json` records eight HTTPS question cases, six invalid requests, three isolation cases, matching license text, and healthy pre-existing sites. `hosted-container-permissions.json` distinguishes actual service anonymous denials from disposable deployed-code member/admin checks; no production account was altered.
+
+`hosted-browser.json` records all four pages at 390×844, skip-to-main, keyboard Work/Direction navigation, the group case link, displayed refusal, positive JSON citation and changed-source state. Screenshots were visually inspected. A first browser evidence script tried to read text from a collapsed trace using `inner_text`; the script was corrected to use `text_content` and rerun. One HTTPS check during restart received an unavailable non-JSON response; post-readiness checks passed. These interrupted checks are not represented as passes.
+
+[CI run 46714921048](https://github.com/ssp344/my-app-studio/actions/runs/46714921048) passed `check` (Ubuntu) and `windows` for the deployed code revision. `ci.json` is authenticated readback of the jobs and steps. Later documentation/evidence revisions are distinguished from deployed runtime code.
+
+Final hosted link inventory: 35 links, 30 public HTTP 200; fragments found where checked. Five private group links returned anonymous HTTP 404 and were verified separately through authenticated GitHub reads. Public contact remains unconfirmed. See `links.json`; private access is not counted as public success.

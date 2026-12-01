@@ -1,0 +1,193 @@
+{
+  "environment": "public HTTPS links; private links labeled separately",
+  "checks": [
+    {
+      "url": "https://github.com/kushalpatel71/is373-group-content-system",
+      "status": 404,
+      "private_evidence": "Authenticated connector read verified repository, shared record, reviews and commit. Public accessibility/instructor access not established."
+    },
+    {
+      "url": "https://github.com/kushalpatel71/is373-group-content-system/blob/main/docs/group-plan.md#peer-review-decision-trail",
+      "status": 404,
+      "private_evidence": "Authenticated connector read verified repository, shared record, reviews and commit. Public accessibility/instructor access not established."
+    },
+    {
+      "url": "https://github.com/kushalpatel71/is373-group-content-system/commit/3b914f454b50555e8072aaca2f6d734c699244d5",
+      "status": 404,
+      "private_evidence": "Authenticated connector read verified repository, shared record, reviews and commit. Public accessibility/instructor access not established."
+    },
+    {
+      "url": "https://github.com/kushalpatel71/is373-group-content-system/pull/2#pullrequestreview-5878564014",
+      "status": 404,
+      "private_evidence": "Authenticated connector read verified repository, shared record, reviews and commit. Public accessibility/instructor access not established."
+    },
+    {
+      "url": "https://github.com/kushalpatel71/is373-group-content-system/pull/3#pullrequestreview-5878989258",
+      "status": 404,
+      "private_evidence": "Authenticated connector read verified repository, shared record, reviews and commit. Public accessibility/instructor access not established."
+    },
+    {
+      "url": "https://github.com/pgvector/pgvector",
+      "status": 200,
+      "final_url": "https://github.com/pgvector/pgvector"
+    },
+    {
+      "url": "https://github.com/ssp344",
+      "status": 200,
+      "final_url": "https://github.com/ssp344"
+    },
+    {
+      "url": "https://github.com/ssp344/IS-373/blob/main/.github/workflows/deploy.yml",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/IS-373/blob/main/.github/workflows/deploy.yml"
+    },
+    {
+      "url": "https://github.com/ssp344/IS-373/blob/review-3-checked/IS373-Individual-Plan.md#1-portfolio--career-research",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/IS-373/blob/review-3-checked/IS373-Individual-Plan.md#1-portfolio--career-research",
+      "fragment_present": true
+    },
+    {
+      "url": "https://github.com/ssp344/IS-373/blob/review-3-checked/IS373-Individual-Plan.md#2-rag-app--technical-research",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/IS-373/blob/review-3-checked/IS373-Individual-Plan.md#2-rag-app--technical-research",
+      "fragment_present": true
+    },
+    {
+      "url": "https://github.com/ssp344/IS-373/blob/review-3-checked/IS373-Individual-Plan.md#review-3-checked-release",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/IS-373/blob/review-3-checked/IS373-Individual-Plan.md#review-3-checked-release",
+      "fragment_present": true
+    },
+    {
+      "url": "https://github.com/ssp344/IS-373/pull/2",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/IS-373/pull/2"
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/blob/main/LEARNING.md",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/blob/main/LEARNING.md"
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/blob/main/SPEC.md",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/blob/main/SPEC.md"
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/blob/review-2-build/docs/review-2/source-import.md",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/blob/review-2-build/docs/review-2/source-import.md"
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/tree/review-3-checked",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/tree/review-3-checked"
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/tree/review-3-checked/docs/review-3",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/tree/review-3-checked/docs/review-3"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5186628007",
+      "status": 200,
+      "final_url": "https://job-boards.greenhouse.io/togetherai?error=true"
+    },
+    {
+      "url": "https://neo4j.com/docs/getting-started/appendix/graphdb-concepts/",
+      "status": 200,
+      "final_url": "https://neo4j.com/docs/getting-started/appendix/graphdb-concepts/"
+    },
+    {
+      "url": "https://shiv-is373.xyz",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz"
+    },
+    {
+      "url": "https://shiv-is373.xyz/api/review/license",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/api/review/license"
+    },
+    {
+      "url": "https://shiv-is373.xyz/portfolio",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/portfolio"
+    },
+    {
+      "url": "https://shiv-is373.xyz/portfolio#direction",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/portfolio#direction",
+      "fragment_present": true
+    },
+    {
+      "url": "https://shiv-is373.xyz/portfolio#main",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/portfolio#main",
+      "fragment_present": true
+    },
+    {
+      "url": "https://shiv-is373.xyz/portfolio#work",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/portfolio#work",
+      "fragment_present": true
+    },
+    {
+      "url": "https://shiv-is373.xyz/portfolio/delivery",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/portfolio/delivery"
+    },
+    {
+      "url": "https://shiv-is373.xyz/portfolio/delivery#main",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/portfolio/delivery#main",
+      "fragment_present": true
+    },
+    {
+      "url": "https://shiv-is373.xyz/portfolio/delivery#release-evidence",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/portfolio/delivery#release-evidence",
+      "fragment_present": true
+    },
+    {
+      "url": "https://shiv-is373.xyz/portfolio/rag",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/portfolio/rag"
+    },
+    {
+      "url": "https://shiv-is373.xyz/portfolio/rag#main",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/portfolio/rag#main",
+      "fragment_present": true
+    },
+    {
+      "url": "https://shiv-is373.xyz/rag",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/rag"
+    },
+    {
+      "url": "https://shiv-is373.xyz/rag#main",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/rag#main",
+      "fragment_present": true
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/app-psql.html#APP-PSQL-META-COMMANDS-COPY",
+      "status": 200,
+      "final_url": "https://www.postgresql.org/docs/18/app-psql.html#APP-PSQL-META-COMMANDS-COPY",
+      "fragment_present": true
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/datatype-json.html#DATATYPE-JSON",
+      "status": 200,
+      "final_url": "https://www.postgresql.org/docs/18/datatype-json.html#DATATYPE-JSON",
+      "fragment_present": true
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/sql-copy.html#id-1.9.3.55.5",
+      "status": 200,
+      "final_url": "https://www.postgresql.org/docs/18/sql-copy.html#id-1.9.3.55.5",
+      "fragment_present": true
+    }
+  ]
+}
