@@ -84,3 +84,55 @@ def test_portfolio_routes_and_existing_bookstore(client):
     assert client.get("/portfolio/unknown").status_code == 404
     assert "Book Store" in client.get("/").text
     assert client.get("/review-static/review.css").status_code == 200
+
+
+def test_topical_questions_need_more_than_a_matching_product_name(client):
+    """Uncovered predicates must not turn related storage prose into an answer."""
+    client.post("/api/review/import", json={"source_ids": ["psql", "copy", "json"]})
+    for question in (
+        "Does jsonb automatically encrypt credit card numbers?",
+        "Does jsonb encrypt data?",
+        "Can COPY prevent ransomware?",
+        "Does jsonb support indexing and automatic encryption?",
+        "Can psql \\copy recover deleted files?",
+    ):
+        result = client.post(
+            "/api/review/query",
+            json={"source_ids": ["psql", "copy", "json"], "question": question},
+        ).json()
+        assert result["status"] == "insufficient_evidence", question
+        assert result["sources"] == [], question
+        assert result["answer"].startswith("Insufficient evidence"), question
+    # The JSON topic genuinely retrieves passages in the failing case. Refusal
+    # must come from missing evidence, not disabling retrieval or JSON questions.
+    assert client.post(
+        "/api/review/query",
+        json={
+            "source_ids": ["json"],
+            "question": "Does jsonb automatically encrypt credit card numbers?",
+        },
+    ).json()["retrieved"]
+
+
+def test_selected_sources_cannot_borrow_answer_evidence(client):
+    """Importing everything must not let a JSON-only query use COPY evidence."""
+    client.post("/api/review/import", json={"source_ids": ["psql", "copy", "json"]})
+    result = client.post(
+        "/api/review/query",
+        json={
+            "source_ids": ["json"],
+            "question": "Can I import a CSV from my laptop with jsonb?",
+        },
+    ).json()
+    assert result["status"] == "insufficient_evidence"
+    assert result["sources"] == []
+    assert all(p["source_id"] == "json" for p in result["retrieved"])
+    result = client.post(
+        "/api/review/query",
+        json={
+            "source_ids": ["copy"],
+            "question": "Who reads the file for SQL COPY FROM 'file.csv' versus psql \\copy?",
+        },
+    ).json()
+    assert result["status"] == "insufficient_evidence"
+    assert result["sources"] == []

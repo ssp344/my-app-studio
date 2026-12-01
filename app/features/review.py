@@ -30,6 +30,66 @@ EXPANSIONS = {
     "differs": "difference",
     "differ": "difference",
 }
+# A small, disclosed lexical vocabulary, not a semantic answerability model.
+# Normalize both questions and evidence; never discard an unknown question term.
+EVIDENCE_ALIASES = {
+    "laptop": "client",
+    "remote": "server",
+    "machine": "server",
+    "import": "copy",
+    "csv": "file",
+    "reads": "read",
+    "reading": "read",
+    "writes": "write",
+    "writing": "write",
+    "stores": "store",
+    "stored": "store",
+    "storing": "store",
+    "differs": "difference",
+    "differ": "difference",
+    "support": "supports",
+    "indexes": "indexing",
+    "index": "indexing",
+    "files": "file",
+    "types": "type",
+}
+
+
+def evidence_terms(text):
+    """Conservative content coverage; paraphrases outside this vocabulary refuse."""
+    text = re.sub(r"\bwhite\s+space\b", "whitespace", text.lower())
+    return {EVIDENCE_ALIASES.get(term, term) for term in tokens(text)}
+
+
+def answer_evidence(question, passages):
+    """Require question content in the actual quoted text, beyond a topic match.
+
+    This blocks uncovered predicates (e.g. encryption) even when jsonb retrieves
+    a high-scoring storage paragraph. Coverage is necessary, not entailment;
+    quoted excerpts still require reader verification.
+    """
+    citations = []
+    seen = set()
+    for passage in passages:
+        if passage["source_id"] not in seen:
+            citations.append(passage)
+            seen.add(passage["source_id"])
+        if len(citations) == 2:
+            break
+    required = evidence_terms(question)
+    covered = evidence_terms(" ".join(item["text"] for item in citations))
+    # A paragraph's heading identifies its command even if the prose says
+    # "this operation"; headings must not cover requested behavior/predicates.
+    covered |= evidence_terms(" ".join(item["title"] for item in citations)) & {
+        "copy",
+        "\\copy",
+        "psql",
+        "json",
+        "jsonb",
+    }
+    missing = sorted(required - covered)
+    topic = required & {"copy", "\\copy", "json", "jsonb"}
+    return (citations if topic and not missing else []), missing
 
 
 def tokens(text, expand=False):
@@ -173,25 +233,8 @@ def query(body: QueryBody, request: Request):
     if not records:
         raise HTTPException(409, "Import the selected source snapshots first.")
     passages = retrieve(body.question, records)
-    # Corpus overlap alone cannot establish an answer to every question. This
-    # narrow demonstration declines questions without its explicit topic terms.
-    topic = set(tokens(body.question, expand=True)) & {
-        "copy",
-        "\\copy",
-        "json",
-        "jsonb",
-    }
-    supported = bool(passages and topic)
-    citations = []
-    if supported:
-        # Prefer evidence from distinct manuals for command-comparison questions.
-        seen = set()
-        for passage in passages:
-            if passage["source_id"] not in seen:
-                citations.append(passage)
-                seen.add(passage["source_id"])
-            if len(citations) == 2:
-                break
+    citations, missing = answer_evidence(body.question, passages)
+    supported = bool(citations)
     answer = (
         "\n\n".join(
             f"[{index}] {item['text']}" for index, item in enumerate(citations, 1)
@@ -206,6 +249,10 @@ def query(body: QueryBody, request: Request):
         "status": "supported_excerpt" if supported else "insufficient_evidence",
         "answer": answer,
         "retrieved": passages,
+        "evidence_check": {
+            "method": "conservative lexical coverage of quoted text; not entailment",
+            "uncovered_terms": missing,
+        },
         "sources": [
             {
                 "citation": index,

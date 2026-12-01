@@ -1,5 +1,12 @@
 # IS373 App Studio
 
+## Individual Review 3 checked release
+
+The `review-3-checked` branch fixes the topical unsupported-answer regression,
+adds a verified Physics group planning case, and records controlled restart
+persistence. [Review 3 changes, limits and setup](docs/review-3/release.md).
+The app remains extractive; real generative RAG is a disclosed blocker.
+
 ## Individual Review 2 build
 
 The `review-2-build` branch adds a [hosted portfolio](https://shiv-is373.xyz/portfolio)

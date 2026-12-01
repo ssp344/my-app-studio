@@ -176,3 +176,30 @@ def _check_role_boundary(page, server, username):
             expect(
                 page.get_by_role("heading", name="Administration", exact=True)
             ).to_be_visible()
+
+
+def test_review_keyboard_phone_and_question_refusal(page, server):
+    """Exercise the changed review UI with real retrieval and source selection."""
+    for route in ("/portfolio", "/portfolio/rag", "/portfolio/delivery", "/rag"):
+        page.set_viewport_size({"width": 390, "height": 844})
+        page.goto(server.url + route)
+        expect(page.get_by_role("heading", level=1)).to_be_visible()
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        page.keyboard.press("Tab")
+        expect(page.get_by_role("link", name="Skip to content")).to_be_focused()
+        page.keyboard.press("Enter")
+        expect(page.locator("#main")).to_be_focused()
+    page.get_by_role("button", name="Import selected excerpts").click()
+    expect(page.locator("#ask")).to_be_enabled()
+    page.locator("#question").fill(
+        "Does jsonb automatically encrypt credit card numbers?"
+    )
+    page.locator("#ask").click()
+    expect(page.locator("#query-status")).to_have_text("Insufficient evidence")
+    expect(page.locator("#answer a")).to_have_count(0)
+    page.locator("#question").fill("How does jsonb differ from json?")
+    page.locator("#ask").click()
+    expect(page.locator("#answer")).to_contain_text("decomposed binary format")
+    expect(page.locator("#answer a")).to_have_count(1)
+    page.locator('input[value="psql"]').uncheck()
+    expect(page.locator("#ask")).to_be_disabled()

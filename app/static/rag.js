@@ -59,7 +59,7 @@ select("question-form").addEventListener("submit", async (event) => {
   select("answer").replaceChildren(); select("passages").replaceChildren();
   try {
     const result = await api("/api/review/query", {question: select("question").value.trim(), source_ids: importedSources});
-    select("query-status").textContent = result.status === "insufficient_evidence" ? "Insufficient evidence" : "Extractive answer · verify the source";
+    select("query-status").textContent = result.status === "insufficient_evidence" ? "Insufficient evidence" : "Matched excerpts · verify the source";
     paragraph(select("answer"), result.answer, "answer-text");
     for (const source of result.sources) {
       const line = paragraph(select("answer"), "");
