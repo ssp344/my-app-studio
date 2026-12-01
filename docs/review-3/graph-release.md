@@ -23,3 +23,7 @@ The first local generation trial supplied both the SQL and psql paragraphs. The 
 [Initial local model outputs](local-generation-initial.json) · [Revised local model outputs](local-generation.json) · [Full local checks](local-graph-checks.txt).
 
 Codex implemented and tested this release. Shiv requested the no-cost choice, private group evidence and explicit public contact consent.
+
+## Hosted results
+
+The deployed HTTPS page produced “PostgreSQL server” and “jsonb support indexing” from the real model. Encryption refused before generation. [Actual model outputs](hosted-ready-generation.json). [API evaluation](hosted-graph-checks.json), [browser checks](hosted-graph-browser.json), [graph/chunk restart evidence](restart-graph-check.json) and [deployment log](graph-deployment.txt) record the completed release. An initial browser attempt during restart received HTTP 502. The ready-service rerun passed. Ubuntu and Windows passed for runtime fe8d4e4 in [run 46718414208](https://github.com/ssp344/my-app-studio/actions/runs/46718414208).
