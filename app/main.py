@@ -29,6 +29,7 @@ def create_app(settings=None):
         allowed_hosts=[urlsplit(settings.origin).hostname],
         www_redirect=False,
     )
+    application.state.admit_review_request = review.request_limiter()
     application.state.settings = settings
     application.state.current_user = security.authenticate
     application.state.brand = branding.load_brand
@@ -72,6 +73,13 @@ def create_app(settings=None):
             "img-src 'self'; connect-src 'self'; base-uri 'none'; "
             "frame-ancestors 'none'; form-action 'self'"
         )
+        if request.url.path in {"/rag", "/review-static/model-worker.js"}:
+            response.headers["Content-Security-Policy"] = (
+                "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; "
+                "worker-src 'self'; connect-src 'self' https://huggingface.co "
+                "https://*.huggingface.co https://*.hf.co; base-uri 'none'; "
+                "frame-ancestors 'none'; form-action 'self'"
+            )
         if not request.url.path.startswith("/static/"):
             response.headers["Cache-Control"] = "no-store"
         if settings.mode == "production":

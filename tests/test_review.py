@@ -136,3 +136,34 @@ def test_selected_sources_cannot_borrow_answer_evidence(client):
     ).json()
     assert result["status"] == "insufficient_evidence"
     assert result["sources"] == []
+
+
+def test_graph_edges_have_selected_evidence(client):
+    """A persisted reader relationship resolves to the selected manual's text."""
+    ids = ["copy", "psql", "json"]
+    client.post("/api/review/import", json={"source_ids": ids})
+    body = {"question": "Who reads the file for SQL COPY with a file name?"}
+    trace = client.post("/api/review/query", json={**body, "source_ids": ids}).json()
+    (edge,) = trace["graph_paths"]
+    assert edge["relation"] == "file_reader"
+    assert "server" in edge["object"]
+    assert trace["sources"][0]["chunk_id"] == edge["chunk_id"]
+    scoped = client.post("/api/review/query", json={**body, "source_ids": ["json"]})
+    assert scoped.json()["graph_paths"] == []
+    assert scoped.json()["status"] == "insufficient_evidence"
+
+
+def test_hosted_public_selection_requires_operator_publication(settings):
+    """A visitor may activate existing excerpts but cannot publish missing ones."""
+    from dataclasses import replace
+    from fastapi.testclient import TestClient
+    from app.main import create_app
+    from app.features.publish_review import publish
+
+    production = replace(settings, mode="production", origin="https://example.test")
+    with TestClient(create_app(production), base_url=production.origin) as client:
+        body = {"source_ids": ["json"]}
+        assert client.post("/api/review/import", json=body).status_code == 409
+        assert publish(production) == 15
+        assert client.post("/api/review/import", json=body).json()["inserted"] == 0
+        assert publish(production) == 0

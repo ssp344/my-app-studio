@@ -1,3 +1,5 @@
+> Historical extractive release. [Current graph and generation release](graph-release.md).
+
 # Review 3 checked release — December 1, 2026
 
 This release continues `review-2-build`. The portfolio and assistant use the existing isolated deployment at `/home/deploy/apps/is373-individual-review`, Compose project `is373-individual-review`, file `compose.review.yaml`, service `review`. Review 1/2 records and evidence stay intact.

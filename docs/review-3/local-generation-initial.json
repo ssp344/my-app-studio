@@ -1,0 +1,56 @@
+[
+  {
+    "question": "Does jsonb automatically encrypt credit card numbers?",
+    "status": "insufficient_evidence",
+    "paths": [],
+    "sources": []
+  },
+  {
+    "question": "Who reads the file for SQL COPY with a file name?",
+    "status": "supported_excerpt",
+    "paths": [
+      {
+        "subject": "sql_copy",
+        "relation": "file_reader",
+        "object": "PostgreSQL server (COPY with a filename)",
+        "chunk_id": "pg18-copy-b91294c2cfe3f91b"
+      }
+    ],
+    "sources": [
+      {
+        "citation": 1,
+        "chunk_id": "pg18-copy-b91294c2cfe3f91b",
+        "url": "https://www.postgresql.org/docs/18/sql-copy.html#id-1.9.3.55.5",
+        "title": "COPY: Description"
+      },
+      {
+        "citation": 2,
+        "chunk_id": "pg18-psql-3ee6d3f03c369649",
+        "url": "https://www.postgresql.org/docs/18/app-psql.html#APP-PSQL-META-COMMANDS-COPY",
+        "title": "psql: client-side \\copy"
+      }
+    ],
+    "draft": "Model draft: psql"
+  },
+  {
+    "question": "Does jsonb support indexing?",
+    "status": "supported_excerpt",
+    "paths": [
+      {
+        "subject": "jsonb",
+        "relation": "supports",
+        "object": "indexing",
+        "chunk_id": "pg18-json-f9c8cfba826f39e5"
+      }
+    ],
+    "sources": [
+      {
+        "citation": 1,
+        "chunk_id": "pg18-json-f9c8cfba826f39e5",
+        "url": "https://www.postgresql.org/docs/18/datatype-json.html#DATATYPE-JSON",
+        "title": "JSON Types: introduction"
+      }
+    ],
+    "draft": "Model draft: jsonb also supports indexing"
+  }
+]

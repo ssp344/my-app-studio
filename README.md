@@ -2,10 +2,10 @@
 
 ## Individual Review 3 checked release
 
-The `review-3-checked` branch fixes the topical unsupported-answer regression,
-adds a verified Physics group planning case, and records controlled restart
-persistence. [Review 3 changes, limits and setup](docs/review-3/release.md).
-The app remains extractive; real generative RAG is a disclosed blocker.
+The [hosted assistant](https://shiv-is373.xyz/rag) retrieves evidence from an
+embedded PostgreSQL documentation graph and can run FLAN-T5 in the browser.
+See the [current setup and checks](docs/review-3/graph-release.md).
+The [initial extractive release](docs/review-3/release.md) is dated history.
 
 ## Individual Review 2 build
 
