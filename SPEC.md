@@ -94,3 +94,10 @@ establish this repository's completion or the learner's own reasoning.
 - Completed merged lesson PRs: [APP-001 #2](https://github.com/ssp344/my-app-studio/pull/2), [APP-002 #4](https://github.com/ssp344/my-app-studio/pull/4), [APP-003 #6](https://github.com/ssp344/my-app-studio/pull/6). Corresponding issues #1, #3 and #5 are closed.
 - [Actual GitHub CI runs](https://github.com/ssp344/my-app-studio/actions/workflows/check.yml): inspect the latest main run for both check and windows.
 - Learning evidence gaps remain explicit: APP-001 prediction; APP-002 and APP-003 independent check interpretations. No missing student answers have been invented.
+
+## Review 4 local scope
+
+- Make portfolio case-study links explicit and name them after their projects.
+- Add an import-first instruction beside Find supporting passages, linked with aria-describedby.
+- Work in the separate review-4-local clone. Shiv later authorized commits and pushes to separate Review 4 branches in his own app and course repositories. No deployment or Canvas submission.
+- Evidence: [local changes and checks](docs/review-4/README.md). Kushal’s actual retry remains pending.

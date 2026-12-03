@@ -189,8 +189,35 @@ def test_review_keyboard_phone_and_question_refusal(page, server):
         expect(page.get_by_role("link", name="Skip to content")).to_be_focused()
         page.keyboard.press("Enter")
         expect(page.locator("#main")).to_be_focused()
+    for width in (1280, 390):
+        page.set_viewport_size({"width": width, "height": 844})
+        page.goto(server.url + "/portfolio")
+        page.get_by_role("link", name="Explore the work").click()
+        for project, path in (
+            ("PostgreSQL docs assistant", "/portfolio/rag"),
+            ("Physics Study-Guide Content System", "/portfolio/delivery"),
+        ):
+            link = page.get_by_role("link", name=f"Read {project} case study →")
+            expect(link).to_be_visible()
+            link.focus()
+            page.keyboard.press("Enter")
+            expect(page).to_have_url(server.url + path)
+            expect(page.get_by_role("heading", level=1)).to_contain_text(project)
+            page.go_back()
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    page.goto(server.url + "/rag")
+    expect(page.locator("#ask")).to_be_disabled()
+    expect(page.locator("#search-help")).to_be_visible()
+    expect(page.locator("#ask")).to_have_attribute("aria-describedby", "search-help")
+    expect(page.locator("#search-help")).to_contain_text("Import selected excerpts")
     page.get_by_role("button", name="Import selected excerpts").click()
     expect(page.locator("#ask")).to_be_enabled()
+    page.locator("#question").fill("Does jsonb support indexing?")
+    page.locator("#ask").click()
+    expect(page.locator("#answer")).to_contain_text("indexing")
+    expect(page.locator("#answer a")).to_have_attribute(
+        "href", "https://www.postgresql.org/docs/18/datatype-json.html#DATATYPE-JSON"
+    )
     page.locator("#question").fill(
         "Does jsonb automatically encrypt credit card numbers?"
     )

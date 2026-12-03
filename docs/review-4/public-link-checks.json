@@ -1,0 +1,74 @@
+{
+  "checked_at_utc": "2026-12-03T18:45:38.773789+00:00",
+  "results": [
+    {
+      "url": "https://shiv-is373.xyz/portfolio",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/portfolio",
+      "authentication": "anonymous",
+      "review4_named_link_present": false
+    },
+    {
+      "url": "https://shiv-is373.xyz/portfolio/rag",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/portfolio/rag",
+      "authentication": "anonymous",
+      "review4_instruction_present": false
+    },
+    {
+      "url": "https://shiv-is373.xyz/portfolio/delivery",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/portfolio/delivery",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://shiv-is373.xyz/rag",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/rag",
+      "authentication": "anonymous",
+      "review4_instruction_present": false
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/tree/review-3-checked",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/tree/review-3-checked",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/IS-373/blob/review-3-checked/IS373-Individual-Plan.md",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/IS-373/blob/review-3-checked/IS373-Individual-Plan.md",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/datatype-json.html",
+      "status": 200,
+      "final_url": "https://www.postgresql.org/docs/18/datatype-json.html",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/app-psql.html",
+      "status": 200,
+      "final_url": "https://www.postgresql.org/docs/18/app-psql.html",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/sql-copy.html",
+      "status": 200,
+      "final_url": "https://www.postgresql.org/docs/18/sql-copy.html",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/kushalpatel71/is373-group-content-system",
+      "status": 404,
+      "final_url": "https://github.com/kushalpatel71/is373-group-content-system",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5186628007",
+      "status": 200,
+      "final_url": "https://job-boards.greenhouse.io/togetherai?error=true",
+      "authentication": "anonymous"
+    }
+  ]
+}

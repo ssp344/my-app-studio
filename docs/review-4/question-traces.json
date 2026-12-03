@@ -1,0 +1,100 @@
+[
+  {
+    "question": "Does jsonb support indexing?",
+    "mode": "cited excerpts; optional browser FLAN-T5 generation",
+    "status": "supported_excerpt",
+    "answer": "[1] The json and jsonb data types accept almost identical sets of values as input. The major practical difference is one of efficiency. The json data type stores an exact copy of the input text, which processing functions must reparse on each execution; while jsonb data is stored in a decomposed binary format that makes it slightly slower to input due to added conversion overhead, but significantly faster to process, since no reparsing is needed. jsonb also supports indexing, which can be a significant advantage.",
+    "retrieved": [
+      {
+        "id": "pg18-json-f9c8cfba826f39e5",
+        "source_id": "json",
+        "title": "JSON Types: introduction",
+        "source_url": "https://www.postgresql.org/docs/18/datatype-json.html#DATATYPE-JSON",
+        "version": "18",
+        "paragraph": 3,
+        "text": "The json and jsonb data types accept almost identical sets of values as input. The major practical difference is one of efficiency. The json data type stores an exact copy of the input text, which processing functions must reparse on each execution; while jsonb data is stored in a decomposed binary format that makes it slightly slower to input due to added conversion overhead, but significantly faster to process, since no reparsing is needed. jsonb also supports indexing, which can be a significant advantage.",
+        "sha256": "f9c8cfba826f39e58e4282aca6767b1e2281590b8a72e3383e21a64e94b2c793",
+        "fetched_at": "2026-11-19",
+        "score": 0.248893
+      },
+      {
+        "id": "pg18-json-9def7e0584ca1016",
+        "source_id": "json",
+        "title": "JSON Types: introduction",
+        "source_url": "https://www.postgresql.org/docs/18/datatype-json.html#DATATYPE-JSON",
+        "version": "18",
+        "paragraph": 2,
+        "text": "PostgreSQL offers two types for storing JSON data: json and jsonb. To implement efficient query mechanisms for these data types, PostgreSQL also provides the jsonpath data type described in Section 8.14.7.",
+        "sha256": "9def7e0584ca1016ff5fc36e39474575361b386b28ed80c62a79d3bc99e04982",
+        "fetched_at": "2026-11-19",
+        "score": 0.100408
+      }
+    ],
+    "graph_paths": [
+      {
+        "subject": "jsonb",
+        "relation": "supports",
+        "object": "indexing",
+        "chunk_id": "pg18-json-f9c8cfba826f39e5"
+      }
+    ],
+    "evidence_check": {
+      "method": "conservative lexical coverage of quoted text; not entailment",
+      "uncovered_terms": []
+    },
+    "sources": [
+      {
+        "citation": 1,
+        "chunk_id": "pg18-json-f9c8cfba826f39e5",
+        "url": "https://www.postgresql.org/docs/18/datatype-json.html#DATATYPE-JSON",
+        "title": "JSON Types: introduction"
+      }
+    ],
+    "corpus_digest": "e39e6eea068f00e9661ac1665d76184c210b5c1b3468098ae9b81162a0d13ce7"
+  },
+  {
+    "question": "Does jsonb automatically encrypt credit card numbers?",
+    "mode": "cited excerpts; optional browser FLAN-T5 generation",
+    "status": "insufficient_evidence",
+    "answer": "Insufficient evidence in the selected imported excerpts. Try a question about PostgreSQL COPY, psql \\copy, or json/jsonb.",
+    "retrieved": [
+      {
+        "id": "pg18-json-f9c8cfba826f39e5",
+        "source_id": "json",
+        "title": "JSON Types: introduction",
+        "source_url": "https://www.postgresql.org/docs/18/datatype-json.html#DATATYPE-JSON",
+        "version": "18",
+        "paragraph": 3,
+        "text": "The json and jsonb data types accept almost identical sets of values as input. The major practical difference is one of efficiency. The json data type stores an exact copy of the input text, which processing functions must reparse on each execution; while jsonb data is stored in a decomposed binary format that makes it slightly slower to input due to added conversion overhead, but significantly faster to process, since no reparsing is needed. jsonb also supports indexing, which can be a significant advantage.",
+        "sha256": "f9c8cfba826f39e58e4282aca6767b1e2281590b8a72e3383e21a64e94b2c793",
+        "fetched_at": "2026-11-19",
+        "score": 0.226557
+      },
+      {
+        "id": "pg18-json-9def7e0584ca1016",
+        "source_id": "json",
+        "title": "JSON Types: introduction",
+        "source_url": "https://www.postgresql.org/docs/18/datatype-json.html#DATATYPE-JSON",
+        "version": "18",
+        "paragraph": 2,
+        "text": "PostgreSQL offers two types for storing JSON data: json and jsonb. To implement efficient query mechanisms for these data types, PostgreSQL also provides the jsonpath data type described in Section 8.14.7.",
+        "sha256": "9def7e0584ca1016ff5fc36e39474575361b386b28ed80c62a79d3bc99e04982",
+        "fetched_at": "2026-11-19",
+        "score": 0.163923
+      }
+    ],
+    "graph_paths": [],
+    "evidence_check": {
+      "method": "conservative lexical coverage of quoted text; not entailment",
+      "uncovered_terms": [
+        "automatically",
+        "card",
+        "credit",
+        "encrypt",
+        "numbers"
+      ]
+    },
+    "sources": [],
+    "corpus_digest": "e39e6eea068f00e9661ac1665d76184c210b5c1b3468098ae9b81162a0d13ce7"
+  }
+]

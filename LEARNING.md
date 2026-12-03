@@ -36,3 +36,11 @@ Accuracy approval is not proof of understanding. Label simulated trials explicit
 - Review: Learner reviewed the summary and replied “this is good” before publication. AI reviewed permission enforcement, existing-session role changes, signup restrictions, and desktop/mobile admin layouts.
 - Help/gaps: AI implemented routes, templates and tests. Learner requested a distinct admin sign-in page and chose shivadmin; learner entered the password privately, then AI promoted the local account through the trusted CLI. No shared passkey or public role assignment was added. The prepared anonymous /admin redirect to /login remains; /login links to /admin/login. A mistaken /dashboard/admin visit was distinguished from a permission denial. Independent direct-request interpretation remains pending.
 - Evidence links / next step: [Issue #5](https://github.com/ssp344/my-app-studio/issues/5). Full normal checks passed: 99 foundation, 18 cumulative contracts, 2 Chromium tests. [PR #6](https://github.com/ssp344/my-app-studio/pull/6) merged; issue #5 closed. Verify latest main CI before submitting.
+
+## Review 4 local improvements
+
+- Available context: the current Review 4 chat and this review-3-checked local copy.
+- Shiv’s report (paraphrase): Kushal mistook some text for a link after Explore the work reached Selected course work. Shiv encountered a disabled Find supporting passages button before importing sources during his own test.
+- Help: Codex implemented the requested link labels/styles and adjacent import instruction. Codex ran local HTML/API checks, formatting, lint, 107 application tests and 18 contracts. Chromium startup was blocked; visual review remains pending.
+- Peer retry: Pending. No role, skill, evidence found, or RAG retry outcome is attributed to Kushal.
+- Shiv authorized publishing these changes and this AI-drafted summary on separate Review 4 branches. No deployment or Canvas submission. [Check evidence](docs/review-4/README.md).
