@@ -1,0 +1,37 @@
+{
+  "checked_at_utc": "2026-12-04T19:10:34.476825+00:00",
+  "performed_by": "Codex through in-app browser UI on public HTTPS routes; no login",
+  "runtime_revision": "c356f14f6ad5b6d1e28af1e8166772b7a48c43bc",
+  "import": "15 selected chunks ready; 0 newly inserted. Existing IDs are reused.",
+  "supported": {
+    "question": "Does jsonb support indexing?",
+    "status": "Matched excerpts \u00b7 verify the source",
+    "draft": "Model draft: jsonb support indexing",
+    "citation": "https://www.postgresql.org/docs/18/datatype-json.html#DATATYPE-JSON",
+    "citation_opened": true,
+    "citation_observation": "Original PostgreSQL 18 JSON Types introduction opened and displayed the indexing statement."
+  },
+  "unsupported": {
+    "question": "Does jsonb automatically encrypt credit card numbers?",
+    "status": "Insufficient evidence",
+    "answer": "Insufficient evidence in the selected imported excerpts. Try a question about PostgreSQL COPY, psql \\copy, or json/jsonb.",
+    "sources": [],
+    "graph_paths": [],
+    "uncovered_terms": [
+      "automatically",
+      "card",
+      "credit",
+      "encrypt",
+      "numbers"
+    ],
+    "generation_control_visible": false,
+    "missing_evidence": "No automatic encryption, payment-card protection, keys or configuration evidence in these selected excerpts."
+  },
+  "pages_visually_inspected": [
+    "/portfolio",
+    "/portfolio/career",
+    "/portfolio/rag"
+  ],
+  "layout_limits": "Browser viewport override did not consistently yield requested 390px: observed career 650px, technical article 2740px; no horizontal overflow at observed widths. Do not claim a 390px browser UI pass from this tool. CI separately runs exact 390px and 1280px keyboard/navigation checks.",
+  "peer_retry": false
+}

@@ -1,0 +1,35 @@
+{
+  "verified_via": "authenticated GitHub API December 4, 2026",
+  "repository": "kushalpatel71/is373-group-content-system",
+  "inspected_main": "7b5a1b49e0899cadf898ccd14b1cdd2483f7956c",
+  "pull_requests": [
+    {
+      "number": 7,
+      "author": "ssp344",
+      "state": "closed",
+      "merged": true
+    },
+    {
+      "number": 8,
+      "author": "ssp344",
+      "state": "closed",
+      "merged": true
+    },
+    {
+      "number": 10,
+      "author": "ssp344",
+      "state": "closed",
+      "merged": false
+    },
+    {
+      "number": 12,
+      "author": "kushalpatel71",
+      "state": "closed",
+      "merged": true
+    }
+  ],
+  "public_audit": "https://physics.192.81.212.73.sslip.io/api/briefs/8",
+  "audit_observation": "Author kushalpatel71; reviewer ssp344; ssp344 approve version 3 and publish version 4 on December 1.",
+  "team_responsibilities": "Shiv backend intake/validation/security/regression; Kushal frontend/integration/deployment; Amman database/schema/revision/retrieval. Codex assistance disclosed.",
+  "private_links": "Anonymous 404; professor access unverified."
+}

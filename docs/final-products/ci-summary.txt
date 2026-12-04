@@ -1,0 +1,8 @@
+check	Check the declared stage, including the browser	2026-12-04T19:08:45.8851546Z 107 passed, 3 deselected, 1 warning in 3.87s
+check	Check the declared stage, including the browser	2026-12-04T19:08:49.1075971Z 18 passed, 1 warning in 2.61s
+check	Check the declared stage, including the browser	2026-12-04T19:08:56.6861868Z 3 passed, 107 deselected, 1 warning in 6.97s
+check	Check the declared stage, including the browser	2026-12-04T19:08:56.7822394Z ✅ Full APP-003 checks passed, including actual Chromium.
+windows	Check the declared stage, including the browser	2026-12-04T19:08:38.1687868Z 105 passed, 2 skipped, 3 deselected, 1 warning in 13.96s
+windows	Check the declared stage, including the browser	2026-12-04T19:08:47.6315766Z 18 passed, 1 warning in 8.40s
+windows	Check the declared stage, including the browser	2026-12-04T19:08:54.2872313Z 3 passed, 107 deselected, 1 warning in 5.62s
+windows	Check the declared stage, including the browser	2026-12-04T19:08:54.4346178Z ✅ Full APP-003 checks passed, including actual Chromium.

@@ -1,0 +1,79 @@
+ Image is373-individual-review:build2 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 573B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile.review
+#2 transferring dockerfile: 729B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12-slim
+#3 DONE 0.3s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 121B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 DONE 0.0s
+
+#6 [1/9] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#6 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#6 DONE 0.1s
+
+#5 [internal] load build context
+#5 transferring context: 11.76MB 0.2s done
+#5 DONE 0.2s
+
+#7 [2/9] WORKDIR /app
+#7 CACHED
+
+#8 [3/9] COPY requirements-runtime.txt .
+#8 CACHED
+
+#9 [4/9] RUN pip install --no-cache-dir -r requirements-runtime.txt
+#9 CACHED
+
+#10 [5/9] RUN useradd --uid 10001 --create-home appuser && mkdir /data && chown appuser /data
+#10 CACHED
+
+#11 [6/9] COPY app app
+#11 DONE 0.2s
+
+#12 [7/9] COPY studio_tools studio_tools
+#12 DONE 0.2s
+
+#13 [8/9] COPY corpus corpus
+#13 DONE 0.2s
+
+#14 [9/9] RUN python -c "from app.features.review_graph import DATA, Store, RdfFormat; s=Store('/app/pg-graph'); s.load(path=DATA, format=RdfFormat.N_QUADS); s.flush()"
+#14 DONE 1.4s
+
+#15 exporting to image
+#15 exporting layers
+#15 exporting layers 0.9s done
+#15 exporting manifest sha256:5a608c828ac750d412599da701c424ec2ad6fae083adc15df73d58b645582feb
+#15 exporting manifest sha256:5a608c828ac750d412599da701c424ec2ad6fae083adc15df73d58b645582feb 0.0s done
+#15 exporting config sha256:fa7460a2fc50c333ac5688bb309a0ee90736b5a94185312f5c8d98c3db6e32be 0.0s done
+#15 exporting attestation manifest sha256:51d9bbc8c3cfe8d52f214e00a19fd9207832173ee759b39f4f8c451ac8d90f1a 0.0s done
+#15 exporting manifest list sha256:c0f91bb6e25ed5ac78d50593602e0378e617c5db3eaebee51524c860d0539e76 0.0s done
+#15 naming to docker.io/library/is373-individual-review:build2 done
+#15 unpacking to docker.io/library/is373-individual-review:build2
+#15 unpacking to docker.io/library/is373-individual-review:build2 0.3s done
+#15 DONE 1.3s
+
+#16 resolving provenance for metadata file
+#16 DONE 0.0s
+ Image is373-individual-review:build2 Built 
+ Container is373-individual-review-review-1 Recreate 
+ Container is373-individual-review-review-1 Recreated 
+ Container is373-individual-review-review-1 Starting 
+ Container is373-individual-review-review-1 Started 
+NAME                               IMAGE                            COMMAND                  SERVICE   CREATED         STATUS                  PORTS
+is373-individual-review-review-1   is373-individual-review:build2   "uvicorn app.main:cr…"   review    2 seconds ago   Up Less than a second   8000/tcp
+is373-individual-review-review-1 caba592ecfd6
+is373-production-1 840cbfc2ee46
+is373-studio-calculator-calculator-1 d6b7687a35ea
+is373-qa-1 34d28d04ca21
+hosting373-traefik-1 f73afc908783
+c356f14f6ad5b6d1e28af1e8166772b7a48c43bc
