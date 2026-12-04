@@ -101,3 +101,7 @@ establish this repository's completion or the learner's own reasoning.
 - Add an import-first instruction beside Find supporting passages, linked with aria-describedby.
 - Work in the separate review-4-local clone. Shiv later authorized commits and pushes to separate Review 4 branches in his own app and course repositories. No deployment or Canvas submission.
 - Evidence: [local changes and checks](docs/review-4/README.md). Kushal’s actual retry remains pending.
+
+## Final Products — December 4, 2026
+
+Continue Review 4, retain site styling and the two UI fixes, add stable `/portfolio/career` and expanded `/portfolio/rag` articles with top landing links and numbered review sections. Correct group backend credit using actual PRs #7/#8 and public guide #8 audit. Keep pending peer retries/issues explicit. Use the existing isolated Compose release requested in this task, with runtime/source and anonymous verification recorded in `docs/final-products`. Earlier no-deployment statements describe the prior Review 4 task. No Canvas submission.

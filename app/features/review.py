@@ -187,7 +187,7 @@ def retrieve(question, records, graph_ids=frozenset()):
 @router.get("/portfolio/{case}", include_in_schema=False)
 def portfolio(request: Request, case: str = "index"):
     """Keep stable case-study URLs while leaving the bookstore homepage intact."""
-    if case not in {"index", "rag", "delivery"}:
+    if case not in {"index", "career", "rag", "delivery"}:
         raise HTTPException(404)
     return request.app.state.templates.TemplateResponse(
         request=request, name="portfolio.html", context={"case": case}

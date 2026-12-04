@@ -79,7 +79,13 @@ def test_source_scope_validation_and_import_required(client):
 
 def test_portfolio_routes_and_existing_bookstore(client):
     """New review pages coexist with the earlier application routes."""
-    for path in ("/portfolio", "/portfolio/rag", "/portfolio/delivery", "/rag"):
+    for path in (
+        "/portfolio",
+        "/portfolio/career",
+        "/portfolio/rag",
+        "/portfolio/delivery",
+        "/rag",
+    ):
         assert client.get(path).status_code == 200
     assert client.get("/portfolio/unknown").status_code == 404
     assert "Book Store" in client.get("/").text

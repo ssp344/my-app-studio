@@ -180,7 +180,13 @@ def _check_role_boundary(page, server, username):
 
 def test_review_keyboard_phone_and_question_refusal(page, server):
     """Exercise the changed review UI with real retrieval and source selection."""
-    for route in ("/portfolio", "/portfolio/rag", "/portfolio/delivery", "/rag"):
+    for route in (
+        "/portfolio",
+        "/portfolio/career",
+        "/portfolio/rag",
+        "/portfolio/delivery",
+        "/rag",
+    ):
         page.set_viewport_size({"width": 390, "height": 844})
         page.goto(server.url + route)
         expect(page.get_by_role("heading", level=1)).to_be_visible()
