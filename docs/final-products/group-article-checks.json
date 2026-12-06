@@ -1,0 +1,58 @@
+{
+  "checked_at_utc": "2026-12-06T14:19:05.462946+00:00",
+  "request": "Update only the existing Physics Study-Guide portfolio article at /portfolio/delivery",
+  "source_base": "f142a279638245d26755a8abd6d19dfb2d48a406",
+  "source_identification": {
+    "url": "https://shiv-is373.xyz/portfolio/delivery",
+    "repository": "ssp344/my-app-studio",
+    "source_branch": "review-4-improve",
+    "source_revision": "f142a279638245d26755a8abd6d19dfb2d48a406",
+    "route": "app/features/review.py:186-193",
+    "template": "app/templates/portfolio.html, delivery branch",
+    "layout": "app/templates/review-base.html and app/static/review.css",
+    "render_matches_live": true,
+    "live_html_sha256": "67b2d4b7950eee986490a9afb00d026dd6e37ac3d015cc319d300a00984729b8",
+    "deployment": "Existing scoped source-bundle Compose service review; separate from static-site CI/CD"
+  },
+  "team_record_revision": "dcde4e19bc1a447f54529f6c20bedf41e5938019",
+  "checks": {
+    "command": "python3 studio.py check --fast",
+    "black": "passed",
+    "pylint": "passed",
+    "application_tests": 107,
+    "contracts": 18,
+    "prepared_chromium_journeys": "not run by --fast; pending PR CI",
+    "custom_anonymous_article_browser_checks": 4,
+    "browser_widths": [
+      390,
+      1280
+    ],
+    "javascript_modes": [
+      "enabled",
+      "disabled"
+    ],
+    "overflow_keyboard_and_section_checks": "passed",
+    "unique_links": 31,
+    "public_http_200": 17,
+    "private_team_links_anonymous_404_and_labeled": 14,
+    "other_portfolio_articles_unchanged": {
+      "index": true,
+      "career": true,
+      "rag": true
+    },
+    "public_guide_audit": "version4, author kushalpatel71, reviewer ssp344, approve3/publish4 confirmed"
+  },
+  "source_citation_check": {
+    "clicked_destination": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/motion-of-free-falling-object/",
+    "nasa_http_read": "200; source equations/table independently opened with the web tool and curl",
+    "nasa_browser_table_verified": false,
+    "browser_limitation": "NASA returned a Web Page Blocked page to automated Chromium; not evidence of a project permission failure, and not attributed to Raj’s separate report"
+  },
+  "attribution": "Codex authored this article patch and executed portfolio checks at Shiv’s request. No new unaided student observation, source approval, group-suite run or peer retry was invented.",
+  "retained_warnings": [
+    "Starlette TestClient deprecation",
+    "Python link-check first attempt lacked a usable CA store; strict system curl verification succeeded",
+    "Container preview needed canonical Host header; application TrustedHost checks unchanged"
+  ],
+  "publication_at_this_local_checkpoint": "not yet published; existing live runtime c356f14 inspected read-only; deployment requires the existing scoped service workflow"
+}
